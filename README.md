@@ -2,6 +2,21 @@
 
 A guide to the uncensored, unrestricted AI video generator models on Muapi, with lighter filtering than mainstream tools. Compare the spicy AI video generator endpoints on Muapi — relaxed-moderation tiers of Seedance 2.5, Seedance 2, Wan 3.0, Wan 2.7/2.6/2.2 and MiniMax H3 — across text-to-video, image-to-video and reference-to-video, all behind one API key and one request format. This guide covers Muapi endpoints only; it does not document the upstream providers' direct APIs. Spicy tiers apply relaxed content moderation, but you remain responsible for complying with Muapi's [terms](https://muapi.ai/terms) and applicable law.
 
+<!-- seedance-3-seo -->
+## 🎬 Seedance 3.0 API & Seedance 3.0 Spicy
+
+> **Status:** Seedance 3.0 (Seedance 3) API access through [MuAPI](https://muapi.ai/seedance-3) is being prepared and is listed as coming soon. This repo does not document Seedance 3 endpoints, model IDs, pricing or parameters until MuAPI publishes them. Everything else in this repo works today.
+
+**This repo:** a side-by-side guide to spicy video endpoints (Seedance, Wan, MiniMax).
+
+**Looking for the Seedance 3.0 API?** Follow [Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) for the developer guide and SDK as the integration lands, and [awesome-seedance-3-api-prompts](https://github.com/SamurAIGPT/awesome-seedance-3-api-prompts) for Seedance 3 prompts. Get an API key at [muapi.ai/access-keys](https://muapi.ai/access-keys).
+
+**Looking for Seedance 3.0 Spicy (uncensored Seedance 3)?** "Spicy" is MuAPI's relaxed-moderation tier. A Seedance 3.0 Spicy route has not been announced. Until then, relaxed-moderation Seedance is available today as [Seedance 2.5 Spicy](https://github.com/Anil-matcha/Seedance-2.5-Spicy-API) and [Seedance 2 Spicy](https://github.com/Anil-matcha/Seedance-2-Spicy-API). This repo will be updated if a Seedance 3.0 Spicy tier ships.
+
+> ⚠️ **Content policy notice**: "Spicy" means reduced automated content-safety filtering, not an anything-goes endpoint. Output must still comply with MuAPI's and the underlying provider's terms and applicable law. Do not generate content involving minors, non-consensual imagery, or other prohibited material.
+
+<sub>Keywords: Seedance 3.0 API, Seedance 3 API, Seedance 3.0 API key, Seedance 3.0 text to video, Seedance 3.0 image to video, Seedance 3.0 Spicy, Seedance 3.0 Spicy API, uncensored Seedance 3.0.</sub>
+
 ## Related Projects
 
 - [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.

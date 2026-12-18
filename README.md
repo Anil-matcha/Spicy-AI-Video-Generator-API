@@ -20,6 +20,7 @@ A guide to the uncensored, unrestricted AI video generator models on Muapi, with
 ## Related Projects
 
 - [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.
+- [Seedance 2.6 Spicy API](https://github.com/Anil-matcha/Seedance-2.6-Spicy-API) — guide to Seedance 2.6 Spicy: six modes, 720p/1080p/4K, native audio ([muapi.ai/seedance-2.6-spicy](https://muapi.ai/seedance-2.6-spicy)). Regular Seedance 2.6: [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API).
 - [Seedance 2.5 Spicy API](https://github.com/Anil-matcha/Seedance-2.5-Spicy-API) — deeper guide to the Seedance 2.5 Spicy family.
 - [Seedance 2 Spicy API](https://github.com/Anil-matcha/Seedance-2-Spicy-API) — Seedance 2 Spicy endpoints.
 - [Wan 3.0 Spicy API](https://github.com/Anil-matcha/Wan-3.0-Spicy-API) — Wan 3.0 Spicy endpoints.
@@ -45,6 +46,7 @@ Requests go to `https://api.muapi.ai/api/v1/{endpoint}` with an `x-api-key` head
 
 | Model family | Workflow | Muapi endpoint | Resolutions | Listed price |
 |---|---|---|---|---|
+| Seedance 2.6 Spicy | Text, image, first/last frame, reference, video edit, video extend | `seedance-2.6-spicy-*` | 720p, 1080p, 4k | From $0.437 / sec (720p) |
 | Seedance 2.5 Spicy | Text-to-video | `seedance-2.5-spicy-text-to-video` | 480p, 720p, 1080p, 4k | $0.187–$1.87 / sec |
 | Seedance 2.5 Spicy | Image-to-video | `seedance-2.5-spicy-image-to-video` | 480p, 720p, 1080p, 4k | $0.187–$1.87 / sec |
 | Seedance 2 Spicy | Text-to-video | `seedance-2-spicy-text-to-video` | 720p, 1080p, 4k | see playground page |

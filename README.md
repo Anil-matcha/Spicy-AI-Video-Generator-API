@@ -19,6 +19,7 @@ A guide to the uncensored, unrestricted AI video generator models on Muapi, with
 
 ## Related Projects
 
+- [AI Spicy Video Generator API on Hugging Face](https://huggingface.co/Muapi/AI-Spicy-Video-Generator-API)
 - [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.
 - [Seedance 2.6 Spicy API](https://github.com/Anil-matcha/Seedance-2.6-Spicy-API) — guide to Seedance 2.6 Spicy: six modes, 720p/1080p/4K, native audio ([muapi.ai/seedance-2.6-spicy](https://muapi.ai/seedance-2.6-spicy)). Regular Seedance 2.6: [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API).
 - [Seedance 2.5 Spicy API](https://github.com/Anil-matcha/Seedance-2.5-Spicy-API) — deeper guide to the Seedance 2.5 Spicy family.
